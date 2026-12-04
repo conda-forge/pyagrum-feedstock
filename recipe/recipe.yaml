@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://gitlab.com/agrumery/aGrUM/-/archive/${{ version }}/aGrUM-${{ version }}.tar.bz2
-  sha256: 0801279339f15ac6102205ef84ddbdf5c828c1e1bb0ee74578c46c67147a3301
+  sha256: 4f28e25cd2058d9d946ce1c9467f5f9119225a571c30c7c1550f3c9425ca2d7e
 
 build:
   number: 0
