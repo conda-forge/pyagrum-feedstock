@@ -1,5 +1,6 @@
 set PYTHONUTF8=1
 set PYTHONIOENCODING=utf-8
+set MPLBACKEND=Agg
 
 cmake -LAH -G "Ninja" ^
     -DCMAKE_BUILD_TYPE=Release ^
