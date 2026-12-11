@@ -65,7 +65,7 @@ tests:
         - pyagrum.lib.bn2roc
         - pyagrum.lib.bn2scores
         - pyagrum.lib.bn_vs_bn
-        - pyagrum.lib.ktbn
+        - pyagrum.ktbn
         - pyagrum.lib.notebook
       pip_check: false
       python_version:
