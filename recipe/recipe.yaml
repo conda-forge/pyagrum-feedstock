@@ -1,5 +1,5 @@
 context:
-  version: "3.5.0"
+  version: "3.5.1"
 
 package:
   name: pyagrum
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://gitlab.com/agrumery/aGrUM/-/archive/${{ version }}/aGrUM-${{ version }}.tar.bz2
-  sha256: 4f28e25cd2058d9d946ce1c9467f5f9119225a571c30c7c1550f3c9425ca2d7e
+  sha256: fb2e0fca69cdbf65bfe155954543533d707cfbe78ae127361f6e2f7e880f1ebc
 
 build:
   number: 0
